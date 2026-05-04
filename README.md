@@ -77,4 +77,5 @@ cd donation-api
 mvn spring-boot:run
 ```
 
-API feat by José Maria.
+## AUTHOR
+José Maria
